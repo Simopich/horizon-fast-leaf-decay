@@ -1,0 +1,12 @@
+[package]
+name = "fast-leaf-decay"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Accelerate natural leaf decay through Horizon's vanilla random ticks."
+
+[package.metadata.horizon]
+sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

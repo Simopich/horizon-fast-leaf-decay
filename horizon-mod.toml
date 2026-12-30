@@ -1,0 +1,9 @@
+id = "fast_leaf_decay"
+name = "Fast Leaf Decay (WASM)"
+version = "0.1.0"
+description = "Accelerates natural leaf decay after leaves lose their support, using the game's own leaf ticks."
+authors = ["Simopich"]
+license = "MIT"
+api = "0.2"
+side = "server"
+capabilities = ["registries"]

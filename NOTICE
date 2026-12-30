@@ -1,0 +1,9 @@
+Fast Leaf Decay (WASM) is an independent Horizon implementation under the MIT license. It ships original Rust code and uses the game's own blocks, drops, and gameplay.
+
+The public native Horizon reference is Fast Leaf Decay by OrangeRosee, licensed MIT. Its separately owned registry ID is fastleafdecay. This package uses fast_leaf_decay.
+https://github.com/OrangeRosee/fastleafdecay
+https://github.com/horizon-rust/horizon-mods/blob/main/mods/fastleafdecay.toml
+
+The native reference credits the MIT-licensed Fast Leaf Decay plugin on Modrinth. Olafski's similarly named CurseForge project is listed as All Rights Reserved. No source, binaries, or assets from these projects are included.
+https://modrinth.com/plugin/fast-leaf-decay
+https://www.curseforge.com/minecraft/mc-mods/fast-leaf-decay
